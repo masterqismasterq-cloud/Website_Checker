@@ -58,8 +58,8 @@
     "status_code": null,
     "ssl_days_remaining": null,
     "content_valid": null,
-    "last_check": "2026-12-13 23:54:07",
-    "total_checks": 2094,
+    "last_check": "2026-12-14 13:06:09",
+    "total_checks": 2095,
     "successful_checks": 187,
     "uptime": 8.93,
     "alert_sent": true
