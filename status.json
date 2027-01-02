@@ -53,13 +53,13 @@
   },
   "BBRBet Landing Page": {
     "online": false,
-    "error": "HTTPSConnectionPool(host='bbrgames.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbrgames.com', port=443) at 0x7fe804509ba0>, 'Connection to bbrgames.com timed out. (connect timeout=10)'))",
+    "error": "HTTPSConnectionPool(host='bbrgames.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='bbrgames.com', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))",
     "latency": null,
     "status_code": null,
     "ssl_days_remaining": null,
     "content_valid": null,
-    "last_check": "2027-01-02 01:38:42",
-    "total_checks": 2167,
+    "last_check": "2027-01-02 08:31:16",
+    "total_checks": 2168,
     "successful_checks": 187,
     "uptime": 8.63,
     "alert_sent": true
